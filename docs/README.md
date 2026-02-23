@@ -1,3 +1,11 @@
+ДЗ №2: Доровской Евгений
+Использовались команды:
+1. git checkout/switch - создание и смены ветки
+2. git reset --hard HEAD~1 - принудительное удаление последнего коммита
+3. git reset --soft HEAD~2 - слияние двух последних коммитов
+4. git status, commit, log, add
+5. git restore --worktree --source develop - возврат файлов (readme, calculate) к состоянию develop
+6. git rm - удаление файлов (circle, square)
 
 # How to use calculator:
 1. Run `python calculate.py`
